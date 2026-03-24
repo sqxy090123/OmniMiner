@@ -1,0 +1,107 @@
+# F License
+
+## 作者列表 / Author Tree
+
+```
+sqxy090123 <sqx20150423@gmail.com|sqx20150423@outlook.com>
+```
+
+---
+
+### 1. Definitions / 定义
+
+**English**  
+- **“Library”** means the software, code, media files, and other resources published by the Authors under this License.  
+- **“Source Code”** means the human-readable form of the Library, including any modifications.  
+- **“Commercial Use”** means using the Library for any business or profit-oriented activity, including but not limited to embedding in paid products, providing paid services, or generating advertising revenue.  
+- **“Redistribution”** means making the Library (or any part of it) available to a third party in any form, whether original or modified.  
+- **“Derived Work”** means any work that incorporates the Library, in whole or in part, including but not limited to software projects, libraries, or applications.
+
+**中文**  
+- **“库”** 指作者根据本许可证发布的软件、代码、媒体文件等资源的集合。  
+- **“源代码”** 指库的人类可读形式，包括任何修改版本。  
+- **“商业使用”** 指将库用于任何商业或营利性活动，包括但不限于嵌入付费产品、提供收费服务、产生广告收益等。  
+- **“二次分发”** 指将库（或其任何部分）以任何形式（原始或修改）提供给第三方。  
+- **“派生作品”** 指部分或全部包含库的任何作品，包括但不限于软件项目、代码库或应用程序。
+
+---
+
+### 2. Commercial Use Allowed / 允许商业使用
+
+**English**  
+The Authors grant any individual or organization the **unrestricted right to use the Library for commercial purposes**, without the need for additional permission. This includes integrating the Library into commercial products, offering commercial services that utilize the Library, or any other commercial activity.
+
+**中文**  
+作者授予任何个人或组织**将库用于商业目的的无限制权利**，无需另行获得授权。这包括将库集成到商业产品中、提供使用库的商业服务，或任何其他商业活动。
+
+---
+
+### 3. Prohibitions: Redistribution and Sale of Source Code / 禁止：二次分发与销售源代码
+
+**English**  
+**You may not redistribute the Library (in original or modified form) to any third party, nor may you sell the Source Code of the Library, either alone or as part of a product.**  
+This prohibition does not prevent you from:
+- Using the Library in your own derived work;
+- Distributing your derived work as a whole, provided the Library is not separated and redistributed independently.
+
+**中文**  
+**不得将库（原始或修改版本）二次分发给任何第三方，也不得销售库的源代码（无论是单独销售还是作为产品的一部分）。**  
+此禁令不限制您：
+- 在自己的派生作品中使用库；
+- 整体分发您的派生作品，但前提是库未被分离并独立分发。
+
+---
+
+### 4. License Propagation / 许可证传递
+
+**English**  
+Any derived work that incorporates this Library **must include a copy of this License** (the full text) and retain the author tree and all original terms.  
+If the derived work is already governed by another license that **permits only a single license** (e.g., some proprietary or custom licenses), then at a minimum, the **prohibition on redistribution and sale of source code** (Section 3) must be enforced, while the commercial use allowance (Section 2) shall be interpreted in accordance with the requirements of the other license.
+
+**中文**  
+任何包含本库的派生作品**必须附带本许可证的完整文本**，并保留作者树及所有原始条款。  
+若派生作品原本已受其他许可证约束，且该许可证**只允许单一许可证**（例如某些专有或自定义许可证），则至少必须强制执行**禁止二次分发与销售源代码**（第3条）的规定，而商业使用许可（第2条）应根据另一许可证的要求进行解释。
+
+---
+
+### 5. Authors and Contact / 作者与联系方式
+
+**English**  
+The Authors are listed in the “Author Tree” section at the top of this License.  
+For any inquiries regarding permissions or copyright matters, please contact the Authors using the email addresses provided. If no email is listed, contact the primary Author through the public repository where this License is displayed.
+
+**中文**  
+作者列表位于本许可证开头的“作者树”部分。  
+如需就授权或版权事宜进行咨询，请通过所提供的电子邮件地址联系作者。若未列出邮箱，可通过展示本许可证的公开仓库联系主要作者。
+
+---
+
+### 6. Copyright Infringement / 版权侵权
+
+**English**  
+The Authors respect the intellectual property rights of others. If any rights holder believes that the Library contains infringing content, please contact the Authors (using the emails above), and the relevant content will be removed after verification.
+
+**中文**  
+作者尊重他人知识产权。若任何权利人认为库中包含侵权内容，请联系作者（使用上述邮箱），作者将在核实后移除相关部分。
+
+---
+
+### 7. Disclaimer / 免责声明
+
+**English**  
+The Library is provided “AS IS”, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement.  
+In no event shall the Authors be liable for any direct, indirect, incidental, special, exemplary, or consequential damages arising out of the use of the Library, even if advised of the possibility of such damages.
+
+**中文**  
+本库“按原样”提供，作者不作任何明示或暗示的保证，包括但不限于适销性、特定用途适用性、不侵权等。  
+在任何情况下，作者均不对因使用本库而产生的任何直接、间接、偶然、特殊或惩罚性损害承担责任，即使已被告知此类损害的可能性。
+
+---
+
+### 使用说明
+
+1. 将开头的 **作者列表** 替换为实际的作者信息，每行格式：  
+   `作者名 <邮箱1|邮箱2|...>`  
+   若有多位作者（包括分支或 Fork 的贡献者），请按行列出。  
+2. 如需生成对应的 `LICENSE` 文件，可将此文本保存为 `LICENSE`，并放入项目根目录。  
+3. 若需要 Python 代码自动生成此许可证（支持交互输入作者树），可参考之前提供的脚本，将模板替换为此新版本。
